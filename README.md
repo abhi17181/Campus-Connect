@@ -31,7 +31,7 @@ frontend demo url("https://campusconnect-7xdq.onrender.com");
 ## Installation
 
 ### 1. Clone the Repository
-      git clone ```https://github.com/adityarai795/campusConnect.git```
+      git clone ```https://github.com/abhi17181/Campus-Connect.git```
 
 
 ### 2. Go to api directory and install dependencies:
